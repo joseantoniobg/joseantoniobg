@@ -15,6 +15,8 @@
 <a href="https://www.linkedin.com/in/joseeantonio/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:email@dojose.com.br"><img src="https://img.shields.io/badge/Email-8b5cf6?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
 
+<img src="https://komarev.com/ghpvc/?username=joseantoniobg&label=visualiza%C3%A7%C3%B5es&color=8b5cf6&style=flat-square" alt="Profile views" />
+
 </div>
 
 ---
@@ -67,6 +69,37 @@ A **[Codinova](https://codinova.com.br)** é a minha software house, em Guaxupé
 
 ---
 
+## 🚀 Projetos em destaque · pela Codinova
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://plataforma.assentin.com.br/"><img src="https://raw.githubusercontent.com/joseantoniobg/joseantoniobg/main/assets/case-assentin.jpg" alt="Assentin" /></a>
+      <h4><a href="https://plataforma.assentin.com.br/">Assentin</a></h4>
+      Plataforma de finanças pessoais: entradas e saídas por categoria, comparativos anuais, objetivos e planejamento.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://business.assentin.com.br/"><img src="https://raw.githubusercontent.com/joseantoniobg/joseantoniobg/main/assets/case-assentin-business.jpg" alt="Assentin Business" /></a>
+      <h4><a href="https://business.assentin.com.br/">Assentin Business</a></h4>
+      ERP financeiro SaaS com planos de assinatura: fluxo de caixa, contas a pagar e receber, conciliação bancária.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://educacao.assentin.com.br/"><img src="https://raw.githubusercontent.com/joseantoniobg/joseantoniobg/main/assets/case-assentin-educacao.jpg" alt="Assentin Educação" /></a>
+      <h4><a href="https://educacao.assentin.com.br/">Assentin Educação</a></h4>
+      Plataforma de cursos de educação financeira: portal do aluno, módulos e aulas, acompanhamento de progresso.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.cretinas.com.br/"><img src="https://raw.githubusercontent.com/joseantoniobg/joseantoniobg/main/assets/case-cretinas.jpg" alt="Cretinas do Pop" /></a>
+      <h4><a href="https://www.cretinas.com.br/">Cretinas do Pop</a></h4>
+      Rede social privada só por convite, na web, iOS e Android, com notificações push.
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 🛠️ Tecnologias
 
 <div align="center">
@@ -90,6 +123,9 @@ A **[Codinova](https://codinova.com.br)** é a minha software house, em Guaxupé
 ## 📊 Atividade no GitHub
 
 <div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=joseantoniobg&show_icons=true&hide_rank=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=06B6D4&text_color=C9D1D9&locale=pt-br" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=joseantoniobg&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=06B6D4&text_color=C9D1D9&locale=pt-br" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=joseantoniobg&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=06B6D4&currStreakLabel=8B5CF6&locale=pt_BR" alt="GitHub streak" />
 

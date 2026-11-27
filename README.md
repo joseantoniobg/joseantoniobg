@@ -15,6 +15,8 @@
 <a href="https://www.linkedin.com/in/joseeantonio/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:email@dojose.com.br"><img src="https://img.shields.io/badge/Email-8b5cf6?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
 
+<img src="https://komarev.com/ghpvc/?username=joseantoniobg&label=profile%20views&color=8b5cf6&style=flat-square" alt="Profile views" />
+
 </div>
 
 ---
@@ -67,6 +69,37 @@ const jose = {
 
 ---
 
+## 🚀 Featured work · by Codinova
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://plataforma.assentin.com.br/"><img src="https://raw.githubusercontent.com/joseantoniobg/joseantoniobg/main/assets/case-assentin.jpg" alt="Assentin" /></a>
+      <h4><a href="https://plataforma.assentin.com.br/">Assentin</a></h4>
+      Personal finance platform: income & expenses by category, yearly comparisons, goals and planning.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://business.assentin.com.br/"><img src="https://raw.githubusercontent.com/joseantoniobg/joseantoniobg/main/assets/case-assentin-business.jpg" alt="Assentin Business" /></a>
+      <h4><a href="https://business.assentin.com.br/">Assentin Business</a></h4>
+      Financial ERP SaaS with subscription plans: cash flow, payables & receivables, bank reconciliation.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://educacao.assentin.com.br/"><img src="https://raw.githubusercontent.com/joseantoniobg/joseantoniobg/main/assets/case-assentin-educacao.jpg" alt="Assentin Educação" /></a>
+      <h4><a href="https://educacao.assentin.com.br/">Assentin Educação</a></h4>
+      Financial education course platform: student portal, modules & lessons, progress tracking.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.cretinas.com.br/"><img src="https://raw.githubusercontent.com/joseantoniobg/joseantoniobg/main/assets/case-cretinas.jpg" alt="Cretinas do Pop" /></a>
+      <h4><a href="https://www.cretinas.com.br/">Cretinas do Pop</a></h4>
+      Invite-only private social network on web, iOS and Android, with push notifications.
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 🛠️ Tech stack
 
 <div align="center">
@@ -90,6 +123,9 @@ const jose = {
 ## 📊 GitHub activity
 
 <div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=joseantoniobg&show_icons=true&hide_rank=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=06B6D4&text_color=C9D1D9" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=joseantoniobg&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=06B6D4&text_color=C9D1D9" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=joseantoniobg&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=06B6D4&currStreakLabel=8B5CF6&locale=en" alt="GitHub streak" />
 
