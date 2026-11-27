@@ -63,7 +63,7 @@ A **[Codinova](https://codinova.com.br)** é a minha software house, em Guaxupé
 
 <a href="https://codinova.com.br"><img src="https://img.shields.io/badge/Visite%20codinova.com.br-2F8BFF?style=for-the-badge&logo=rocket&logoColor=white" alt="Visite a Codinova" /></a>
 
-    </td>
+</td>
   </tr>
 </table>
 

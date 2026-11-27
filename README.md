@@ -63,7 +63,7 @@ const jose = {
 
 <a href="https://codinova.com.br"><img src="https://img.shields.io/badge/Visit%20codinova.com.br-2F8BFF?style=for-the-badge&logo=rocket&logoColor=white" alt="Visit Codinova" /></a>
 
-    </td>
+</td>
   </tr>
 </table>
 
