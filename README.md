@@ -11,7 +11,7 @@
 <a href="https://jabg.com.br"><img src="https://img.shields.io/badge/jabg.com.br-Website-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 <a href="https://codinova.com.br"><img src="https://img.shields.io/badge/Codinova-Software%20House-06b6d4?style=for-the-badge&logo=rocket&logoColor=white" alt="Codinova" /></a>
 <a href="https://www.linkedin.com/in/joseeantonio/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:jose@jabg.com.br"><img src="https://img.shields.io/badge/Email-8b5cf6?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
+<a href="mailto:email@dojose.com.br"><img src="https://img.shields.io/badge/Email-8b5cf6?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
 
 </div>
 
