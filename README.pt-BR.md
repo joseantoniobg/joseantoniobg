@@ -30,12 +30,14 @@ const jose = {
   local:       "Guaxupé, MG 🇧🇷 · trabalho remoto",
   foco:        ["Fintech", "Sistemas de pagamento", "IA agêntica"],
   certificado: "Claude Certified Architect",
+  contador:    "CRC-MG 132.196",
   site:        "jabg.com.br",
 };
 ```
 
 - 💳 Desenvolvo **sistemas financeiros escaláveis e soluções de pagamento**, de motores de autorização de cartão de crédito a plataformas com IA.
 - 🤖 Construindo com **Claude, IA agêntica e MCP**.
+- 📊 Também sou **contador habilitado** (**CRC-MG 132.196**), e levo o conhecimento contábil para os sistemas financeiros que desenvolvo.
 - 🌐 Saiba mais sobre mim, meu trabalho e como falar comigo em **[jabg.com.br](https://jabg.com.br)**.
 
 ---

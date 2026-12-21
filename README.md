@@ -25,17 +25,19 @@
 
 ```ts
 const jose = {
-  role:      "Software Engineer @ Ravn",
-  founder:   "Codinova — codinova.com.br",
-  location:  "Guaxupé, MG 🇧🇷 · working remotely",
-  focus:     ["Fintech", "Payment systems", "Agentic AI"],
-  certified: "Claude Certified Architect",
-  website:   "jabg.com.br",
+  role:       "Software Engineer @ Ravn",
+  founder:    "Codinova — codinova.com.br",
+  location:   "Guaxupé, MG 🇧🇷 · working remotely",
+  focus:      ["Fintech", "Payment systems", "Agentic AI"],
+  certified:  "Claude Certified Architect",
+  accountant: "Licensed in Brazil · CRC-MG 132.196",
+  website:    "jabg.com.br",
 };
 ```
 
 - 💳 I build **scalable financial systems and payment solutions**, from credit card authorization engines to AI-powered platforms.
 - 🤖 Building with **Claude, agentic AI and MCP**.
+- 📊 Also a **licensed accountant in Brazil** (Contador, **CRC-MG 132.196**), bringing accounting expertise to the financial software I build.
 - 🌐 More about me, my work and how to reach me at **[jabg.com.br](https://jabg.com.br)**.
 
 ---
